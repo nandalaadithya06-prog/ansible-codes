@@ -21,7 +21,7 @@
         content: "<html>
           <body>
           <h1>My College Name is KPRIT</h1>
-          <p>My Name is Vikram</p>
+          <p>My Name is Adithya</p>
           </body>
           </html>"
         dest: /var/www/html/index.html
